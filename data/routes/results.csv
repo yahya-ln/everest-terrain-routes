@@ -1,0 +1,47 @@
+method,judged_time_h,length_km,length_3d_km,ascent_m,descent_m,max_grade_25m_deg,steep_terrain_share,search_cost_h,vertices,note
+C16,6.8622,12.8446,13.3519,3454.8716,6.1246,26.5991,0.1039,6.8618,370,"Dijkstra, 16 headings, directed Tobler edges"
+C32,6.7887,13.1534,13.6399,3455.9783,7.2312,25.4990,0.1572,6.7865,304,"Dijkstra, 32 headings, directed Tobler edges"
+C48,6.7625,12.8354,13.3299,3452.7468,3.9997,23.9713,0.1429,6.7602,283,"Dijkstra, 48 headings, directed Tobler edges"
+C64,6.7547,12.8545,13.3473,3451.7624,3.0153,23.7867,0.1390,6.7523,264,"Dijkstra, 64 headings, directed Tobler edges; incumbent; WINNER"
+B8,7.0223,13.1679,13.6838,3457.7403,8.9932,31.7848,0.0638,7.0220,466,"Dijkstra, 8 headings, directed Tobler edges"
+A,9.4621,11.4458,12.1960,3454.0552,5.3081,46.4679,0.0024,10.2138,388,"PDF method: route_through_array, uphill Tobler of the slope magnitude, >45° blocked"
+Mapped (South Col),10.6606,12.2642,13.0474,3461.5784,63.0169,49.1385,0.0258,,585,"mapped South Col route: OSM track traced from aggregated GPS activity, Base Camp sampling site -> Summit, straight lines in plan view between vertices"
+
+comparison,value
+winner,C64
+incumbent,C64
+tie_band,0.01
+c16_search_judge_gap,5.98263e-05
+winner_time_h,6.75474
+real_time_h,10.6606
+time_diff_h,3.90588
+mean_sep_m,960.012
+max_sep_m,2401.73
+corridor_share,0.299716
+real_share,0.273316
+start_offset_m,581.222
+end_offset_m,113.383
+start_leg_length_m,581.222
+start_leg_time_h,0.136481
+end_leg_length_m,113.383
+end_leg_time_h,0.0600207
+real_time_with_legs_h,10.8571
+time_diff_with_legs_h,4.10238
+split_point_1,rejoin x=485832 y=3097484 z_dem=5299
+split_point_2,split x=488138 y=3096512 z_dem=6174
+split_point_3,rejoin x=492788 y=3096088 z_dem=8679
+mapped_start_connector_m,241.384
+mapped_end_segment_m,4.86082
+mapped_max_track_segment_m,207.273
+mapped_n_track,583
+mapped_start_connector_time_h,0.05279
+
+marker,published_m,dem_m,raw_diff_m,raw_ok,allowance_m,adjusted_diff_m,status,distance_to_route_m,note
+Base Camp,5300.00,5313.84,+13.8,True,0,+13.8,ok,0.0,"snow-sampling site (Napper et al. 2020, Table 1), not a point on the track"
+Camp 1,6000.00,6041.78,+41.8,True,0,+41.8,ok,100.9,"snow-sampling site (Napper et al. 2020, Table 1)"
+Camp 2,6464.00,6470.82,+6.8,True,0,+6.8,ok,105.9,
+Camp 3,7100.00,7079.41,-20.6,True,0,-20.6,ok,17.6,"mapped marker, elevation agreement only (OSM position tagged SRTM v3, another elevation model)"
+Camp 4,7945.00,7889.57,-55.4,True,0,-55.4,ok,91.1,
+Balcony,8430.00,8308.37,-121.6,True,0,-121.6,ok,12.8,
+South Summit,8749.00,8570.88,-178.1,False,110,-68.1,qualified,36.7,mapped marker; the DEM shows no distinct South Summit along the track
+Summit,8848.86,8712.40,-136.5,True,110,-26.5,ok,0.0,

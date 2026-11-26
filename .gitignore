@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Working notes, specs, plans and handoffs (not part of the published project)
+.superpowers/
+docs/
+handoff*.md
+
+# Previous-run backups kept by the publishing step
+.phase*_previous*/
+
+# Inputs and large outputs: rebuilt by the pipeline (see README)
+data/raw/
+data/*.tif
+data/phase4/*.tif
+data/phase4/*.npy

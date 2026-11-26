@@ -1,0 +1,8 @@
+numpy
+scipy
+rasterio
+matplotlib
+pyvista
+scikit-image>=0.26   # route_baseline_pdf (Phase 3 baseline A): skimage.graph.route_through_array
+numba>=0.68   # time_field.py: compiled backward Dijkstra
+pytest               # phase3_route.py runs the test suite before computing anything
